@@ -1,16 +1,13 @@
-## Hi there 👋
+<Hi, I'm Samridhi 👋
 
-<!--
-**justsamridhi/justsamridhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CS undergraduate learning software engineering  
+💻 Currently working on: DSA + backend projects  
+🧠 Interests: Game Development ,Full Stack And AI/ ML
 
-Here are some ideas to get you started:
+Tech Stack:
+- Languages: C++, Python, JavaScript
+- Backend: Node.js, Express
+- Databases: MongoDB, MySQL
+- Tools: Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Reach me: guptasamridhi242@gmail.com
